@@ -1,0 +1,26 @@
+table with row headers in column A and column headers in rows 3 through 4,,,,,,,,,,,,,
+"Table 3. Annual Estimates of the Population of Metropolitan and Micropolitan Statistical Areas in Puerto Rico: April 1, 2000 to July 1, 2009",,,,,,,,,,,,,
+CBSA Code,Geographic area,Population estimates,,,,,,,,,,2000-04-01 00:00:00,
+,,2009-07-01 00:00:00,2008-07-01 00:00:00,2007-07-01 00:00:00,2006-07-01 00:00:00,2005-07-01 00:00:00,2004-07-01 00:00:00,2003-07-01 00:00:00,2002-07-01 00:00:00,2001-07-01 00:00:00,2000-07-01 00:00:00,Estimates base,Census
+,,,,,,,,,,,,,
+,Metropolitan statistical areas,,,,,,,,,,,,
+10380,"Aguadilla-Isabela-San Sebasti疣, PR",342495,339523,336510,333386,330178,326957,323675,320403,317104,313512,312602,312602
+21940,"Fajardo, PR",80707,80637,80543,80390,80215,80054,79853,79557,79191,78737,78533,78533
+25020,"Guayama, PR",84284,84252,84236,84240,84217,84213,84137,83988,83851,83674,83570,83570
+32420,"Mayagez, PR",109842,110595,111258,111888,112522,113090,113656,114229,114723,115016,115048,115048
+38660,"Ponce, PR",262414,262946,263387,263721,264099,264404,264680,265006,265069,264836,264912,264919
+41900,"San Germ疣-Cabo Rojo, PR",148559,147276,145971,144668,143352,141982,140656,139375,138014,136524,136212,136212
+41980,"San Juan-Caguas-Guaynabo, PR",2617089,2608654,2599793,2590116,2579238,2567829,2555974,2543180,2529003,2513144,2509007,2509007
+49500,"Yauco, PR",125266,124607,123997,123340,122575,121779,120995,120160,119233,118264,118063,118063
+,Micropolitan statistical areas,,,,,,,,,,,,
+10260,"Adjuntas, PR",18292,18372,18461,18571,18666,18772,18918,19057,19145,19213,19143,19143
+17620,"Coamo, PR",72417,72051,71674,71274,70863,70450,70072,69717,69305,68823,68710,68710
+27580,"Jayuya, PR",18470,18369,18273,18166,18035,17904,17779,17643,17518,17377,17318,17318
+42180,"Santa Isabel, PR",23052,22942,22811,22693,22546,22368,22194,22004,21809,21625,21665,21665
+46580,"Utuado, PR",34240,34368,34541,34712,34856,34972,35073,35167,35200,35252,35336,35336
+"Note: The April 1, 2000 estimates base reflects changes to the Census 2000 population resulting from legal boundary updates as of January 1, 2009, other geographic program changes, and the Count Question Resolution program.  All geographic boundaries for the July 1, 2009 population estimates series are defined as of January 1, 2009.  The Office of Management and Budget's statistical area definitions for metropolitan and micropolitan statistical areas are those issued by that agency in November 2008 <http://www.whitehouse.gov/omb/assets/omb/bulletins/fy2009/09-01.pdf>.",,,,,,,,,,,,,
+The metropolitan and micropolitan statistical area population estimates in Puerto Rico are based upon the municipio estimates.  The methodology for municipio estimates is available at: <http://www.census.gov/popest/topics/methodology/2009-prm-meth.pdf>.,,,,,,,,,,,,,
+Suggested Citation:,,,,,,,,,,,,,
+"Table 3. Annual Estimates of the Population of Metropolitan and Micropolitan Statistical Areas in Puerto Rico: April 1, 2000 to July 1, 2009 (CBSA-EST2009-03)",,,,,,,,,,,,,
+"Source: U.S. Census Bureau, Population Division",,,,,,,,,,,,,
+Release Date: March 2010,,,,,,,,,,,,,

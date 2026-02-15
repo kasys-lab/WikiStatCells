@@ -1,0 +1,13 @@
+[project]
+name = "dds-dataset"
+version = "0.1.0"
+description = "WikiStatCells dataset build tools"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pytest>=8.4.0",
+    "ty>=0.0.17",
+    "typer>=0.20.1",
+    "xlrd>=2.0.2",
+]
